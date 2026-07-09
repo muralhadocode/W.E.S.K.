@@ -1,1 +1,1 @@
-int pinEcho = 
+int pinEcho = 1
